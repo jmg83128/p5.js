@@ -1,0 +1,87 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f4f4f9;
+    color: #333;
+    text-align: center;
+}
+
+header {
+    background-color: #4CAF50;
+    color: white;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+h1 {
+    margin: 0;
+    font-size: 2.5em;
+}
+
+main {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+.assignment-container {
+    display: flex;
+    flex-direction: column; /* 세로 배열 */
+    gap: 30px; /* 행 간격 */
+}
+
+.assignment-row {
+    display: flex;
+    justify-content: space-around; /* 항목 간 균등한 간격 */
+    gap: 20px; /* 열 간격 */
+}
+
+.assignment-item {
+    background-color: white;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    padding: 20px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    flex: 1; /* 공간 균등 분배 */
+    max-width: 500px;
+    transition: transform 0.2s;
+}
+
+.assignment-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+.view-button {
+    display: inline-block;
+    background-color: #007bff;
+    color: white;
+    padding: 10px 20px;
+    text-decoration: none;
+    border-radius: 5px;
+    margin-top: 15px;
+    transition: background-color 0.2s;
+}
+
+.view-button:hover {
+    background-color: #0056b3;
+}
+
+footer {
+    margin-top: 50px;
+    padding: 15px 0;
+    background-color: #eee;
+    font-size: 0.9em;
+    color: #666;
+}
+
+/* 반응형 디자인: 화면이 작아지면 항목들을 세로로 배열 */
+@media (max-width: 768px) {
+    .assignment-row {
+        flex-direction: column;
+    }
+    .assignment-item {
+        max-width: 100%; /* 모바일에서 전체 폭 사용 */
+    }
+}
